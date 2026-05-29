@@ -1,0 +1,84 @@
+{
+  "n_transactions": 768,
+  "n_items": 21,
+  "min_support": 0.05,
+  "n_frequent_itemsets": 1190,
+  "n_rules_total": 5347,
+  "base_diabetes_rate": 0.349,
+  "top_risk_rules": [
+    {
+      "antecedents": "Age=Middle, BMI=Obese, Glucose=Prediabetic, Insulin=Normal",
+      "support": 0.052,
+      "confidence": 0.833,
+      "lift": 2.388
+    },
+    {
+      "antecedents": "BMI=Obese, BP=Normal, Glucose=Prediabetic, Insulin=Normal",
+      "support": 0.061,
+      "confidence": 0.81,
+      "lift": 2.322
+    },
+    {
+      "antecedents": "BMI=Obese, Glucose=Prediabetic, Insulin=Normal",
+      "support": 0.098,
+      "confidence": 0.806,
+      "lift": 2.311
+    },
+    {
+      "antecedents": "BMI=Obese, Glucose=Prediabetic, Preg=Many",
+      "support": 0.069,
+      "confidence": 0.803,
+      "lift": 2.301
+    },
+    {
+      "antecedents": "Age=Middle, Glucose=Prediabetic, Preg=Many",
+      "support": 0.056,
+      "confidence": 0.796,
+      "lift": 2.282
+    },
+    {
+      "antecedents": "BMI=Obese, Glucose=Prediabetic, Pedigree=High",
+      "support": 0.07,
+      "confidence": 0.794,
+      "lift": 2.276
+    },
+    {
+      "antecedents": "BMI=Obese, Glucose=Prediabetic, Insulin=Normal, Pedigree=Low",
+      "support": 0.053,
+      "confidence": 0.788,
+      "lift": 2.259
+    },
+    {
+      "antecedents": "Age=Middle, BMI=Obese, Glucose=Prediabetic",
+      "support": 0.068,
+      "confidence": 0.788,
+      "lift": 2.258
+    }
+  ],
+  "top_protective_rules": [
+    {
+      "antecedents": "BMI=Normal, Glucose=Normal, Preg=Few",
+      "support": 0.053,
+      "confidence": 1.0,
+      "lift": 1.536
+    },
+    {
+      "antecedents": "Age=Young, BMI=Normal, Insulin=Normal",
+      "support": 0.056,
+      "confidence": 1.0,
+      "lift": 1.536
+    },
+    {
+      "antecedents": "Age=Young, BMI=Normal, Pedigree=Low",
+      "support": 0.081,
+      "confidence": 1.0,
+      "lift": 1.536
+    },
+    {
+      "antecedents": "Age=Young, BMI=Overweight, Preg=Few",
+      "support": 0.053,
+      "confidence": 1.0,
+      "lift": 1.536
+    }
+  ]
+}
